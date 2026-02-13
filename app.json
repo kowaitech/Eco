@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Eco-Point",
+    "slug": "eco-point",
+    "scheme": "com.kowsalya_trainer.ecopoint",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.kowsalya_trainer.ecopoint",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "googleAndroidClientId": "820920057869-eceecmr13p32o6c5p2v57dkvc0dqho93.apps.googleusercontent.com",
+      "googleWebClientId": "820920057869-2hfj2lblsjp7lk0ueuij5s22n9vdlq86.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "a712f1f9-a850-402e-97ea-f4765742f359"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-web-browser",
+      "expo-secure-store"
+    ]
+  }
+}
